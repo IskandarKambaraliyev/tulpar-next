@@ -12,7 +12,10 @@
   "prisma": {
     "seed": "ts-node --compiler-options {\"module\":\"CommonJS\"} prisma/seed.ts",
     "schema": "prisma/schema.prisma",
-    "binaryTargets": ["native", "linux-musl-arm64-openssl-3.0.x"]
+    "binaryTargets": [
+      "native",
+      "linux-musl-arm64-openssl-3.0.x"
+    ]
   },
   "packageManager": "npm@10.5.2",
   "overrides": {
@@ -40,7 +43,7 @@
     "lucide-react": "^0.468.0",
     "mailersend": "^2.3.0",
     "motion": "^11.13.5",
-    "next": "15.0.4",
+    "next": "15.0.7",
     "node-fetch": "^3.3.2",
     "nuqs": "^2.2.3",
     "react": "^19.0.0",
